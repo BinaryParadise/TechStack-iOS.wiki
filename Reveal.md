@@ -9,5 +9,7 @@ add hosts
 install Debugger Commands
 
 > First run Reveal App
+
 > Run Simulator
+
 > Run Xcode
