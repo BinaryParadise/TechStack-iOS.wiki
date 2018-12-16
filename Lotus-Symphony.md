@@ -1,0 +1,10 @@
+- Proxifier `SS`
+- `$`Reveal
+- Xcode
+- Atom
+- iTerm
+- SourceTree
+- YoudaoDict
+- IntelliJ IDEA
+- Chrome
+- `$`CleanMyMac X
